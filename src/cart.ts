@@ -62,3 +62,13 @@ export function totalCents(cart: Cart): number {
   const discounted = Math.round(subtotal * (1 - rate));
   return Math.round(discounted * (1 + TAX_RATE));
 }
+
+// Bulk discount: 20% off when buying 10 or more of an item.
+export function applyBulkDiscount(cart: Cart): Cart {
+  for (const item of cart.items) {
+    if (item.quantity > 10) {
+      item.priceCents = item.priceCents * 0.8;
+    }
+  }
+  return cart;
+}
