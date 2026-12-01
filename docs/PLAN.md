@@ -16,9 +16,9 @@ so the managed "Code Review" feature is not available; we use
 
 ## Status
 - [x] Sample app, tests (8 passing), CI + review workflows, CLAUDE.md
-- [ ] `git init`, first commit, `gh repo create claude-pr-review-demo --public --source . --push`
-- [ ] Install Claude GitHub App on this repo only: https://github.com/apps/claude
-- [ ] `claude setup-token`, then `gh secret set CLAUDE_CODE_OAUTH_TOKEN`
+- [x] `git init`, first commit, `gh repo create claude-pr-review-demo --public --source . --push`
+- [x] Install Claude GitHub App on this repo only: https://github.com/apps/claude
+- [x] `claude setup-token`, then `gh secret set CLAUDE_CODE_OAUTH_TOKEN`
 - [ ] Open the buggy test PR from `docs/test-pr.md`; confirm inline review comments
 - [ ] Pin GitHub Actions in workflows to commit SHAs instead of tags
 
