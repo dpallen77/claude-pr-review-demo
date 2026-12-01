@@ -1,0 +1,13 @@
+{
+  "name": "claude-pr-review-demo",
+  "version": "1.0.0",
+  "description": "Tiny TypeScript shopping-cart app for testing Claude Code PR review in GitHub Actions",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "start": "node --experimental-strip-types src/server.ts",
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "license": "MIT"
+}
