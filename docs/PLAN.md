@@ -20,7 +20,7 @@ so the managed "Code Review" feature is not available; we use
 - [x] Install Claude GitHub App on this repo only: https://github.com/apps/claude
 - [x] `claude setup-token`, then `gh secret set CLAUDE_CODE_OAUTH_TOKEN`
 - [x] Open the buggy test PR from `docs/test-pr.md`; confirm inline review comments
-- [ ] Pin GitHub Actions in workflows to commit SHAs instead of tags
+- [x] Pin GitHub Actions in workflows to commit SHAs instead of tags
 
 ## Next phase (after the first review works)
 1. `npm install -g @fission-ai/openspec@latest` and `openspec init`
